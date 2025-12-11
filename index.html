@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Responsive Landing Page</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Manrope:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="nav">
+      <div class="nav__logo">MYME TECHIES</div>
+      <nav class="nav__links" aria-label="Main navigation">
+        <a href="#home" class="nav__link">Home</a>
+        <a href="#features" class="nav__link">Features</a>
+        <a href="#about" class="nav__link">About</a>
+        <a href="#contact" class="nav__link">Contact</a>
+      </nav>
+      <button class="nav__toggle" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <main id="home" class="hero">
+      <div class="hero__content">
+        <p class="hero__eyebrow">We Transform Ideas into Reality</p>
+        <h1>
+          MYME TECHIES builds modern web, app, and digital solutions that scale
+          with your business.
+        </h1>
+        <p class="hero__copy">
+          From idea to launch, we deliver responsive sites, high-performance
+          applications, and growth-focused digital strategies that elevate your
+          brand.
+        </p>
+        <div class="hero__actions">
+          <a class="btn" href="#contact">Get a Quote</a>
+          <a class="btn btn--ghost" href="#features">View Services</a>
+        </div>
+        <div class="hero__metrics">
+          <div>
+            <strong>Project-ready</strong>
+            <span>End-to-end builds for startups & businesses</span>
+          </div>
+          <div>
+            <strong>Growth-led</strong>
+            <span>Digital strategies that convert</span>
+          </div>
+          <div>
+            <strong>Quality-first</strong>
+            <span>Reliable delivery and ongoing support</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero__visual">
+        <div class="planet"></div>
+        <div class="ring"></div>
+        <div class="dots"></div>
+      </div>
+    </main>
+
+    <section id="features" class="section">
+      <div class="section__header">
+        <p class="section__eyebrow">Core Services</p>
+        <h2>Core Services We Offer</h2>
+        <p class="section__copy">
+          Comprehensive IT and digital services tailored to launch, grow, and
+          scale your business.
+        </p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="card__icon">🛰️</div>
+          <h3>Project Development & IT Solutions</h3>
+          <p>End-to-end development for businesses and startups.</p>
+        </article>
+        <article class="card">
+          <div class="card__icon">💼</div>
+          <h3>Business Development Guidance</h3>
+          <p>Digital strategies that help companies grow.</p>
+        </article>
+        <article class="card">
+          <div class="card__icon">🪄</div>
+          <h3>Web Development</h3>
+          <p>Professional, responsive, SEO-friendly websites.</p>
+        </article>
+        <article class="card">
+          <div class="card__icon">⚡</div>
+          <h3>Application Development</h3>
+          <p>Mobile and desktop apps engineered for performance.</p>
+        </article>
+        <article class="card">
+          <div class="card__icon">📈</div>
+          <h3>Social Media Management</h3>
+          <p>Branding, content creation, and growth marketing.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section__header">
+        <p class="section__eyebrow">Testimonials</p>
+        <h2>Trusted by diverse industries</h2>
+        <p class="section__copy">
+          Recent collaborations that demonstrate our breadth across sectors.
+        </p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="card__icon">🏠</div>
+          <h3>Delight Homes (Real Estate)</h3>
+          <p>Website development that elevates property discovery.</p>
+        </article>
+        <article class="card">
+          <div class="card__icon">🛒</div>
+          <h3>E-commerce Client</h3>
+          <p>Online store setup with conversion-focused UX.</p>
+        </article>
+        <article class="card">
+          <div class="card__icon">✈️</div>
+          <h3>Tours & Travels Client</h3>
+          <p>Business website that streamlines bookings and inquiries.</p>
+        </article>
+        <article class="card">
+          <div class="card__icon">🎨</div>
+          <h3>Ariwork Client</h3>
+          <p>Portfolio/services site that showcases brand credibility.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="section section--inverse">
+      <div class="section__header">
+        <p class="section__eyebrow">Under the hood</p>
+        <h2>Built with expertise</h2>
+        <p class="section__copy">
+          MYME TECHIES is a modern IT solutions company specializing in website
+          development, application development, and digital growth strategies.
+          We help businesses build their online presence with professional,
+          high-quality tech solutions. Our team focuses on innovation,
+          reliability, and delivering results that help brands grow.
+        </p>
+      </div>
+      <div class="about__layout">
+        <ul class="list">
+          <li>
+            <strong>Discovery & Strategy</strong> to align tech delivery with
+            business goals.
+          </li>
+          <li>
+            <strong>Engineering Excellence</strong> across web, mobile, and
+            custom solutions.
+          </li>
+          <li>
+            <strong>Lifecycle Support</strong> for launches, optimizations, and
+            continuous growth.
+          </li>
+        </ul>
+        <div class="about__badge">
+          <span>Responsive</span>
+          <span>Reliable</span>
+          <span>Growth-focused</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="section__header">
+        <p class="section__eyebrow">Ready?</p>
+        <h2>Start your next project</h2>
+        <p class="section__copy">
+          Tell us about your goals—conversion, clarity, or brand polish—and
+          we’ll tailor the experience with the same gold-standard patterns.
+        </p>
+      </div>
+      <form
+        class="form"
+        id="contact-form"
+        action="mailto:sharmisharmila879@gmail.com"
+        method="post"
+        enctype="text/plain"
+        target="_blank"
+      >
+        <label class="form__field">
+          <span>Name</span>
+          <input type="text" name="name" placeholder="Jane Doe" required />
+        </label>
+        <label class="form__field">
+          <span>Email</span>
+          <input
+            type="email"
+            name="email"
+            placeholder="you@example.com"
+            required
+          />
+        </label>
+        <label class="form__field">
+          <span>Message</span>
+          <textarea
+            name="message"
+            rows="4"
+            placeholder="Tell us about your project"
+          ></textarea>
+        </label>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+    </section>
+
+    <footer class="footer">
+      <p>MYME TECHIES • We Transform Ideas into Reality</p>
+      <div class="footer__social">
+        <a href="#home">Back to top</a>
+        <span class="dot"></span>
+        <a
+          href="https://www.instagram.com"
+          aria-label="Instagram"
+          target="_blank"
+          rel="noreferrer noopener"
+          >Instagram</a
+        >
+        <span class="dot"></span>
+        <a
+          href="https://github.com"
+          aria-label="GitHub"
+          target="_blank"
+          rel="noreferrer noopener"
+          >GitHub</a
+        >
+        <span class="dot"></span>
+        <a
+          href="https://wa.me/9025920959"
+          aria-label="WhatsApp"
+          target="_blank"
+          rel="noreferrer noopener"
+          >WhatsApp</a
+        >
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
